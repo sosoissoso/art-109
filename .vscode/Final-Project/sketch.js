@@ -1,10 +1,4 @@
 
-// This contains the use of both Scenemanager and P5.play
-// Documentation and additional examples of these libraries can be found at:
-// https://github.com/mveteanu/p5.SceneManager
-// http://molleindustria.github.io/p5.play/
-
-
 let image1_up, image2_over;
 let img1;
 let snd1,snd2,snd3,snd4;

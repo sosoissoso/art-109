@@ -28,7 +28,7 @@ function interface() {
       jellyImg = loadImage('assets/flyThumbNail.png');
       hatImg = loadImage('assets/adventureThumbNail.png');
       font = loadFont('assets/pastelCrayon.ttf');
-      outputVolume(1.0); // Turn down the volume
+      outputVolume(0.2); // Turn down the volume
   };
 
   // enter() will be called each time SceneManager switches to this scene
